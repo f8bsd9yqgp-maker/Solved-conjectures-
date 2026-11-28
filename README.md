@@ -498,3 +498,7 @@ Candidate analytical proof of Conjecture 23 and its common-palette corollary Con
 ## Pękała–Przybyło Minimum-Tolerance Majority Coloring (Conjectures 24 and 26)
 
 Candidate sharp-order threshold theorem for list and common-palette majority edge-colouring with minimum tolerance a and excess epsilon, including matching capacity obstructions and a corrected uniform parameter formulation. The conjectured small-excess upper bound follows; no claim is made about the authors' intent for unbounded excess. [Proof and audit](proofs/pekala-przybylo-minimum-tolerance/README.md) · [Original paper](https://doi.org/10.37236/13882). AI-assisted, emailed to both authors on 27 November 2026; independent review and priority pending.
+
+## Mizzi’s revised cycle conjectures (candidate proofs)
+
+A permutation-orbit and parity argument proves the TF-cousin cycle assertion for finite simple connected graphs and the companion unstable asymmetric graph assertion, with vertex-disjoint cycles in the second case. [Written proofs](proofs/mizzi-cycle-conjecture/README.md) · [Python verifier](proofs/mizzi-cycle-conjecture/verify.py) · [Original conjectures](https://arxiv.org/abs/2603.27559v4). AI-assisted note dated 28 November 2026; sent to the conjecture author for review. Independent review, Lean verification and discovery priority remain unconfirmed.
