@@ -1,0 +1,7 @@
+'IsolationCounterexample.within_bisim' depends on axioms: [propext, Quot.sound]
+'IsolationCounterexample.compound_bisim' depends on axioms: [propext, Quot.sound]
+'IsolationCounterexample.three_join' depends on axioms: [propext, Quot.sound]
+'IsolationCounterexample.conjecture3_3_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsolationCounterexample.S_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsolationCounterexample.D_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsolationCounterexample.D_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
