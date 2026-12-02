@@ -1,0 +1,3 @@
+'Prisoners.not_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prisoners.conjecture_5_1_5_20_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit code: 0

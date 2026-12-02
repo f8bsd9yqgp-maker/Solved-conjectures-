@@ -1,0 +1,2 @@
+'BurcroffDefant.burcroff_defant_pow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit code: 0
