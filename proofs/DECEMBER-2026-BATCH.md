@@ -1,0 +1,34 @@
+# December 2, 2026 conjecture proof index
+
+These are source-matched proofs and counterexamples with reproducible Lean checks. A check verifies the formal statement and proof, not publication priority. Each proof directory identifies the source and documents the verification.
+
+## New batch: 8 of 30
+
+1. [Carli–Carron–Schenato–Todescato, Conjecture IV.4](carli-carron-schenato-todescato-consensus-iv-4/README.md): counterexample to the consensus comparison.
+2. [Burcroff–Defant, Conjecture 7.3](burcroff-defant-permutation-powers-7-3/README.md): proof for permutation powers.
+3. [Bonato–Marbach–Marcoux–Mishura, hypercube liminal burning](bonato-marbach-marcoux-mishura-hypercube-liminal-burning/README.md): proof for each fixed number of new sources at least two.
+4. [Bagan–Joffard–Kheddouci, Conjecture 1](bagan-joffard-kheddouci-oriented-acyclic-1/README.md): counterexample to the acyclic-set/clique-cover comparison.
+5. [Borg, Conjectures 2.3 and 2.4](borg-hereditary-cross-intersection/README.md): one counterexample to both related claims, counted once.
+6. [Clay, Conjecture 3](clay-shelf-shuffle-harmonic-asymptotic/README.md): harmonic expected-score estimate, uniformly in deck and shelf counts. The earlier strategy-optimality proof is credited separately.
+7. [Brešar et al., Conjecture 3.3](bresar-isolation-game-conjecture-3-3/README.md): counterexample to the Staller-start bound; no assertion about the general Dominator-start bound.
+8. [Xiang–Zhao, Conjecture 2.1](xiang-zhao-triangular-maximal-comparison/README.md): counterexample to the maximal-operator comparison on a bounded-degree tree.
+
+## Earlier batch: 10 of 10 formalized
+
+1. [Füredi–Imolay–Schweitzer, XOR Kneser Conjecture 5](furedi-imolay-schweitzer-xor-kneser-conj5/README.md).
+2. [Füredi–Imolay–Schweitzer, the predicted cross-matching bound with zero correction](furedi-imolay-schweitzer-cross-matchings/README.md).
+3. [Anholcer–Bartkowiak–Bosek–Grytczuk, fair draft Conjecture 4.4](anholcer-bartkowiak-bosek-grytczuk-fair-draft-4-4/README.md).
+4. [Lodato–Shekatkar–Wong, prisoner puzzle Conjecture 5.1](lodato-shekatkar-wong-prisoners-5-1/README.md).
+5. [Alghafri–Dossou-Olory, rooted blocks Conjecture 51](alghafri-dossou-olory-rooted-block-51/README.md).
+6. [Riane–David, Walrasian bargaining Conjecture 5.1](riane-david-walrasian-bargaining-5-1/README.md).
+7. [Rivera, permutation-root parity Conjecture 1.4](rivera-permutation-root-parity-1-4/README.md).
+8. [Booth–Vraciu, determinant degree Conjecture 3.7](booth-vraciu-determinant-degree-3-7/README.md).
+9. [Bufetov–Obukhov, surface tension Conjecture 4.6](bufetov-obukhov-surface-tension-4-6/README.md).
+10. [Cohen-Rider–Riehl–Wang Hu, pattern recurrence Conjecture 6.1](cohen-rider-riehl-wang-hu-pattern-recurrence-6-1/README.md).
+
+## Separate open problems, not counted in the new batch
+
+- [Fiscus et al., Snooker Domination Problem 23](fiscus-snooker-domination-caterpillar/README.md).
+- [Fiscus et al., Snooker Domination Problem 29](fiscus-snooker-domination-kneser/README.md).
+- [Kozyakin, Problem 2](kozyakin-alternating-matrices-problem-2/README.md).
+- [Caserta et al., Problem 4.8](caserta-derivations-open-problem-4-8/README.md).
