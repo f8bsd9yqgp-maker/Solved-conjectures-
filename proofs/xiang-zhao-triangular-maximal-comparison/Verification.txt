@@ -1,0 +1,7 @@
+'XiangZhao.no_uniform_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiangZhao.ball_triangle_comparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiangZhao.no_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiangZhao.graph_every_pair_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiangZhao.ball_is_graph_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiangZhao.adjacency_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiangZhao.xiang_zhao_conjecture_2_1_false' depends on axioms: [propext, Classical.choice, Quot.sound]
