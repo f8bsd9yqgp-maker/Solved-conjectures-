@@ -1,0 +1,6 @@
+'LefschetzFull.source_admissible_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'LefschetzFull.booth_vraciu_3_7_false' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Lean exit code: 0

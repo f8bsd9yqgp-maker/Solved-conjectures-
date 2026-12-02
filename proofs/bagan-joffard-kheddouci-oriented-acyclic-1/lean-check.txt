@@ -1,0 +1,7 @@
+'OrientedCounterexample.dag_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedCounterexample.good_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrientedCounterexample.specific_margin' depends on axioms: [propext]
+'OrientedCounterexample.bagan_joffard_kheddouci_conjecture1_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean exit code: 0
