@@ -1,0 +1,3 @@
+'Kozyakin.problem2_negative' depends on axioms: [propext, Quot.sound]
+'Kozyakin.problem2_matrix_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit code: 0

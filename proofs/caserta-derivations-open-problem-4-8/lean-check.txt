@@ -1,0 +1,3 @@
+'Caserta.Caserta48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Caserta.Caserta48_conjugation_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit code: 0
