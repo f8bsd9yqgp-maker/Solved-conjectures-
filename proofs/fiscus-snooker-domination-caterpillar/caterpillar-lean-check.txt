@@ -1,0 +1,3 @@
+'CaterpillarDomination.raw_odd_caterpillar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CaterpillarDomination.odd_caterpillar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddPathDomination.first_wins_odd_path' depends on axioms: [propext, Classical.choice, Quot.sound]

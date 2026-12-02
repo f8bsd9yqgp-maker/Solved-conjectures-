@@ -1,0 +1,1 @@
+'KneserDomination.first_player_wins_exactly_three' depends on axioms: [propext, Classical.choice, Quot.sound]
