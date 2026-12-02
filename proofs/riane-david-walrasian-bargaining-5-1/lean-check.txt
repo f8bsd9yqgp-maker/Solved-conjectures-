@@ -1,0 +1,4 @@
+'BargainingMarket.fixed_excess_at_large_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BargainingMarket.exists_market' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BargainingMarket.not_vanishing_concession' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit code: 0

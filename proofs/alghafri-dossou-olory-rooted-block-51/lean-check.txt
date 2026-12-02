@@ -1,0 +1,9 @@
+'RootedBlocks.interval_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapCount.intervals_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapCount.marked_intervals' depends on axioms: [propext, Quot.sound]
+'RootedBlocks.list_gap_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootedBlocks.numbering_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootedBlocks.rank_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootedBlocks.ear_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootedBlocks.conjecture51' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit code: 0
