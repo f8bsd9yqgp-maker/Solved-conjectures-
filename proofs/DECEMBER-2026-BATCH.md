@@ -2,7 +2,7 @@
 
 These are source-matched proofs and counterexamples with reproducible Lean checks. A check verifies the formal statement and proof, not publication priority. Each proof directory identifies the source and documents the verification.
 
-## New batch: 23 of 30
+## New batch: 25 of 30
 
 1. [Carli–Carron–Schenato–Todescato, Conjecture IV.4](carli-carron-schenato-todescato-consensus-iv-4/README.md): counterexample to the consensus comparison.
 2. [Burcroff–Defant, Conjecture 7.3](burcroff-defant-permutation-powers-7-3/README.md): proof for permutation powers.
@@ -30,6 +30,9 @@ These are source-matched proofs and counterexamples with reproducible Lean check
 22. [Alexeev–Ellis–Richter–Thanatipanonda, Conjecture 3](impartial-tak-penult-density-conjecture-3/README.md): every penult has at least \(n^2/3-4n\) tokens, establishing the conjectured asymptotic density.
 
 23. [Grove–Ladas, Conjecture 2.2](grove-ladas-non-equilibrium-limit/README.md): only equilibria of the positive max-ratio recurrence can converge.
+
+24. [Linero Bas–Nieves Roldán, Conjecture 1](linero-nieves-forbidden-period-conjecture-1/README.md): a real max-type recurrence with forbidden least period 218.
+25. [Dębski–Grytczuk–Pawlik, Conjecture 2](debski-grytczuk-pawlik-bifurcate-2/README.md): an infinite bifurcate chain using all four letters in every word.
 
 ## Earlier batch: 10 of 10 formalized
 

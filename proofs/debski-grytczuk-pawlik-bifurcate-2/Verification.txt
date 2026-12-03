@@ -1,0 +1,1 @@
+'Bifurcate.conjecture_two' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
