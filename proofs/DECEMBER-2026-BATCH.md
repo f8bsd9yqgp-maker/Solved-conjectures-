@@ -2,7 +2,7 @@
 
 These are source-matched proofs and counterexamples with reproducible Lean checks. A check verifies the formal statement and proof, not publication priority. Each proof directory identifies the source and documents the verification.
 
-## New batch: 25 of 30
+## New batch: 26 of 30
 
 1. [Carli–Carron–Schenato–Todescato, Conjecture IV.4](carli-carron-schenato-todescato-consensus-iv-4/README.md): counterexample to the consensus comparison.
 2. [Burcroff–Defant, Conjecture 7.3](burcroff-defant-permutation-powers-7-3/README.md): proof for permutation powers.
@@ -33,6 +33,8 @@ These are source-matched proofs and counterexamples with reproducible Lean check
 
 24. [Linero Bas–Nieves Roldán, Conjecture 1](linero-nieves-forbidden-period-conjecture-1/README.md): a real max-type recurrence with forbidden least period 218.
 25. [Dębski–Grytczuk–Pawlik, Conjecture 2](debski-grytczuk-pawlik-bifurcate-2/README.md): an infinite bifurcate chain using all four letters in every word.
+
+26. [Briden–Ladas–Nesemann, odd forcing-period conjecture](briden-ladas-nesemann-forcing-period/README.md): coefficients of least period 5 admit a positive solution of least period 15, not eventually period 20.
 
 ## Earlier batch: 10 of 10 formalized
 
