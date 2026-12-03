@@ -2,7 +2,7 @@
 
 These are source-matched proofs and counterexamples with reproducible Lean checks. A check verifies the formal statement and proof, not publication priority. Each proof directory identifies the source and documents the verification.
 
-## New batch: 9 of 30
+## New batch: 10 of 30
 
 1. [Carli–Carron–Schenato–Todescato, Conjecture IV.4](carli-carron-schenato-todescato-consensus-iv-4/README.md): counterexample to the consensus comparison.
 2. [Burcroff–Defant, Conjecture 7.3](burcroff-defant-permutation-powers-7-3/README.md): proof for permutation powers.
@@ -14,6 +14,7 @@ These are source-matched proofs and counterexamples with reproducible Lean check
 8. [Xiang–Zhao, Conjecture 2.1](xiang-zhao-triangular-maximal-comparison/README.md): counterexample to the maximal-operator comparison on a bounded-degree tree.
 
 9. [Hetyei, Conjecture 6.10](hetyei-novices-chance-6-10/README.md): exact threshold for the Novice’s Chance inequality.
+10. [Cohensius–Larsson–Meir–Wahlstedt, Conjecture 37](cohensius-larsson-meir-wahlstedt-cumulative-sacrifice-37/README.md): counterexample to the sacrifice comparison in zero-sum cumulative subtraction.
 
 ## Earlier batch: 10 of 10 formalized
 

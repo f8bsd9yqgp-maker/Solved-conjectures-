@@ -1,0 +1,6 @@
+'CumulativeSubtraction.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CumulativeSubtraction.line_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+39 {5: -11, 9: -8, 20: 19, 22: 18} unique optimum 20
+19 {5: 1, 9: 0} unique optimum 5
+14 {5: -4, 9: 4} unique optimum 9
+5 {5: 5} unique optimum 5
