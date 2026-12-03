@@ -1,0 +1,25 @@
+Checking Interface.lean
+Checking Structural.lean
+'ElizaldeRubey.nesting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElizaldeRubey.slot_endpoint_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElizaldeRubey.tight_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElizaldeRubey.closed_interval_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElizaldeRubey.one_boundary_alternates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Projection.lean
+'ElizaldeRubey.greedy_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElizaldeRubey.projected_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElizaldeRubey.greedy_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElizaldeRubey.greedyWord_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RankProfile.lean
+'ElizaldeRubey.rank_count_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Boundary.lean
+'ElizaldeRubey.rank_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElizaldeRubey.flat_alternating_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sufficiency.lean
+'ERDyck.flatA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERDyck.flatB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Uniqueness.lean
+Checking Main.lean
+'ElizaldeRubey.elizalde_rubey_conjecture_6_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElizaldeRubey.elizalde_rubey_source_conjecture_6_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElizaldeRubey.elizalde_rubey_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
