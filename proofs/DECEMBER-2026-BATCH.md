@@ -2,7 +2,7 @@
 
 These are source-matched proofs and counterexamples with reproducible Lean checks. A check verifies the formal statement and proof, not publication priority. Each proof directory identifies the source and documents the verification.
 
-## New batch: 26 of 30
+## New batch: 28 of 30
 
 1. [Carli–Carron–Schenato–Todescato, Conjecture IV.4](carli-carron-schenato-todescato-consensus-iv-4/README.md): counterexample to the consensus comparison.
 2. [Burcroff–Defant, Conjecture 7.3](burcroff-defant-permutation-powers-7-3/README.md): proof for permutation powers.
@@ -35,6 +35,9 @@ These are source-matched proofs and counterexamples with reproducible Lean check
 25. [Dębski–Grytczuk–Pawlik, Conjecture 2](debski-grytczuk-pawlik-bifurcate-2/README.md): an infinite bifurcate chain using all four letters in every word.
 
 26. [Briden–Ladas–Nesemann, odd forcing-period conjecture](briden-ladas-nesemann-forcing-period/README.md): coefficients of least period 5 admit a positive solution of least period 15, not eventually period 20.
+
+27. [Dong–Ge–Gong–Ning–Ouyang–Tay, Conjecture 2](dong-et-al-chromatic-logarithm-conjecture-2/README.md): a connected theta graph has a positive fifth logarithmic derivative at −1.
+28. [Stević, third-order boundedness conjecture](stevic-third-order-max-boundedness/README.md): all positive solutions are bounded above and away from zero throughout the conjectured parameter region.
 
 ## Earlier batch: 10 of 10 formalized
 

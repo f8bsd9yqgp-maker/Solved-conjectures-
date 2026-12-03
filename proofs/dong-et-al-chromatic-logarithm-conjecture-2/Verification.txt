@@ -1,0 +1,3 @@
+'DongTheta.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DongTheta.pTheta_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DongTheta.DongGeGongNingOuyangTay_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
