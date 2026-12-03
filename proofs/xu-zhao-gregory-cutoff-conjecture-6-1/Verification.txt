@@ -1,0 +1,2 @@
+'Gregory.xu_zhao_conjecture_6_1_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gregory.gregory_eventual_wrong_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

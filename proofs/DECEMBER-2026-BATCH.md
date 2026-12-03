@@ -2,7 +2,7 @@
 
 These are source-matched proofs and counterexamples with reproducible Lean checks. A check verifies the formal statement and proof, not publication priority. Each proof directory identifies the source and documents the verification.
 
-## New batch: 20 of 30
+## New batch: 22 of 30
 
 1. [Carli–Carron–Schenato–Todescato, Conjecture IV.4](carli-carron-schenato-todescato-consensus-iv-4/README.md): counterexample to the consensus comparison.
 2. [Burcroff–Defant, Conjecture 7.3](burcroff-defant-permutation-powers-7-3/README.md): proof for permutation powers.
@@ -25,6 +25,9 @@ These are source-matched proofs and counterexamples with reproducible Lean check
 18. [Petyuk, Conjecture 1](petyuk-simplified-de-bruijn-conjecture-1/README.md): a 1,620-letter representation of the ternary simplified de Bruijn graph on all 81 length-four words.
 19. [Manna–Mandal–Tura, Conjecture 13.6](manna-mandal-tura-threshold-integrality-13-6/README.md): exact eccentricity-spectrum criterion and infinitely many integral threshold graphs.
 20. [Elizalde–Rubey, Conjecture 6.7](elizalde-rubey-lattice-contact-conjecture-6-7/README.md): complete two-way classification of the lattice-path regions with flat contact counts.
+
+21. [Xu–Zhao, Conjecture 6.1](xu-zhao-gregory-cutoff-conjecture-6-1/README.md): uniform bound disproves the proposed growth scale of the Gregory sign cutoff.
+22. [Alexeev–Ellis–Richter–Thanatipanonda, Conjecture 3](impartial-tak-penult-density-conjecture-3/README.md): every penult has at least \(n^2/3-4n\) tokens, establishing the conjectured asymptotic density.
 
 ## Earlier batch: 10 of 10 formalized
 
