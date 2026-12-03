@@ -2,7 +2,7 @@
 
 These are source-matched proofs and counterexamples with reproducible Lean checks. A check verifies the formal statement and proof, not publication priority. Each proof directory identifies the source and documents the verification.
 
-## New batch: 28 of 30
+## New batch: 30 of 30
 
 1. [Carli–Carron–Schenato–Todescato, Conjecture IV.4](carli-carron-schenato-todescato-consensus-iv-4/README.md): counterexample to the consensus comparison.
 2. [Burcroff–Defant, Conjecture 7.3](burcroff-defant-permutation-powers-7-3/README.md): proof for permutation powers.
@@ -39,6 +39,9 @@ These are source-matched proofs and counterexamples with reproducible Lean check
 27. [Dong–Ge–Gong–Ning–Ouyang–Tay, Conjecture 2](dong-et-al-chromatic-logarithm-conjecture-2/README.md): a connected theta graph has a positive fifth logarithmic derivative at −1.
 28. [Stević, third-order boundedness conjecture](stevic-third-order-max-boundedness/README.md): all positive solutions are bounded above and away from zero throughout the conjectured parameter region.
 
+29. [Fishelson–Han, Conjecture 2](fishelson-han-novelty-game-conjecture-2/README.md): a three-player novelty strategy on 35 labels beats the conjectured lower bound; both distinct-label and repeated-label readings are formally checked.
+30. [Shaviv, Conjecture 15](shaviv-arrow-board-symmetry-conjecture-15/README.md): only the identity and main-diagonal reflection always preserve the doubly rooted arrow-board graph.
+
 ## Earlier batch: 10 of 10 formalized
 
 1. [Füredi–Imolay–Schweitzer, XOR Kneser Conjecture 5](furedi-imolay-schweitzer-xor-kneser-conj5/README.md).
@@ -51,6 +54,11 @@ These are source-matched proofs and counterexamples with reproducible Lean check
 8. [Booth–Vraciu, determinant degree Conjecture 3.7](booth-vraciu-determinant-degree-3-7/README.md).
 9. [Bufetov–Obukhov, surface tension Conjecture 4.6](bufetov-obukhov-surface-tension-4-6/README.md).
 10. [Cohen-Rider–Riehl–Wang Hu, pattern recurrence Conjecture 6.1](cohen-rider-riehl-wang-hu-pattern-recurrence-6-1/README.md).
+
+## Additional verified conjectures, not counted in the new batch
+
+- [Miyadera et al., weighted true–false Conjecture 8.1](miyadera-weighted-true-false-8-1/README.md).
+- [Berenhaut–Foley–Stević, odd-delay boundedness](berenhaut-foley-stevic-odd-delay-boundedness/README.md): all real logarithmic orbits are bounded for odd delay, and the original positive multiplicative orbits stay bounded away from zero.
 
 ## Separate open problems, not counted in the new batch
 
