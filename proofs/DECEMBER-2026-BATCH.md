@@ -2,7 +2,7 @@
 
 These are source-matched proofs and counterexamples with reproducible Lean checks. A check verifies the formal statement and proof, not publication priority. Each proof directory identifies the source and documents the verification.
 
-## New batch: 17 of 30
+## New batch: 19 of 30
 
 1. [Carli–Carron–Schenato–Todescato, Conjecture IV.4](carli-carron-schenato-todescato-consensus-iv-4/README.md): counterexample to the consensus comparison.
 2. [Burcroff–Defant, Conjecture 7.3](burcroff-defant-permutation-powers-7-3/README.md): proof for permutation powers.
@@ -22,6 +22,8 @@ These are source-matched proofs and counterexamples with reproducible Lean check
 15. [Cohensius–Larsson–Meir–Wahlstedt, Conjecture 32](cohensius-larsson-meir-wahlstedt-truncated-duality-32/README.md): exact greedy convergence and both quotient duality identities.
 16. [Bradshaw–Clow–Stacho, Conjecture 7.3](bradshaw-clow-stacho-product-corner-conjecture-7-3/README.md): three distinct automata with a common corner function need not synchronize to the corner tuple.
 17. [Linusson–Özdemir, Conjecture 4](linusson-ozdemir-plancherel-marginal-4/README.md): equality of the stationary particle-position and number-of-ones distributions.
+18. [Petyuk, Conjecture 1](petyuk-simplified-de-bruijn-conjecture-1/README.md): a 1,620-letter representation of the ternary simplified de Bruijn graph on all 81 length-four words.
+19. [Manna–Mandal–Tura, Conjecture 13.6](manna-mandal-tura-threshold-integrality-13-6/README.md): exact eccentricity-spectrum criterion and infinitely many integral threshold graphs.
 
 ## Earlier batch: 10 of 10 formalized
 
