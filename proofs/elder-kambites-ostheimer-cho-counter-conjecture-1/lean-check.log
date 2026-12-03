@@ -1,0 +1,3 @@
+'ChoRank.conjecture_one_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChoRank.SharedOffset.free_abelian_recognition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChoRank.elder_kambites_ostheimer_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

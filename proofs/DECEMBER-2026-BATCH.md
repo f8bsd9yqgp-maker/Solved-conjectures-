@@ -2,7 +2,7 @@
 
 These are source-matched proofs and counterexamples with reproducible Lean checks. A check verifies the formal statement and proof, not publication priority. Each proof directory identifies the source and documents the verification.
 
-## New batch: 10 of 30
+## New batch: 12 of 30
 
 1. [Carli–Carron–Schenato–Todescato, Conjecture IV.4](carli-carron-schenato-todescato-consensus-iv-4/README.md): counterexample to the consensus comparison.
 2. [Burcroff–Defant, Conjecture 7.3](burcroff-defant-permutation-powers-7-3/README.md): proof for permutation powers.
@@ -15,6 +15,8 @@ These are source-matched proofs and counterexamples with reproducible Lean check
 
 9. [Hetyei, Conjecture 6.10](hetyei-novices-chance-6-10/README.md): exact threshold for the Novice’s Chance inequality.
 10. [Cohensius–Larsson–Meir–Wahlstedt, Conjecture 37](cohensius-larsson-meir-wahlstedt-cumulative-sacrifice-37/README.md): counterexample to the sacrifice comparison in zero-sum cumulative subtraction.
+11. [Shah–Kiselev, Conjecture 8.6](shah-kiselev-valuation-8-6/README.md): exact p-adic valuation for every prime.
+12. [Elder–Kambites–Ostheimer, Conjecture 1](elder-kambites-ostheimer-cho-counter-conjecture-1/README.md): three Cho counters recognize the word problem of the rank-two free abelian group.
 
 ## Earlier batch: 10 of 10 formalized
 
