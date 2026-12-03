@@ -2,7 +2,7 @@
 
 These are source-matched proofs and counterexamples with reproducible Lean checks. A check verifies the formal statement and proof, not publication priority. Each proof directory identifies the source and documents the verification.
 
-## New batch: 13 of 30
+## New batch: 14 of 30
 
 1. [Carli–Carron–Schenato–Todescato, Conjecture IV.4](carli-carron-schenato-todescato-consensus-iv-4/README.md): counterexample to the consensus comparison.
 2. [Burcroff–Defant, Conjecture 7.3](burcroff-defant-permutation-powers-7-3/README.md): proof for permutation powers.
@@ -18,6 +18,7 @@ These are source-matched proofs and counterexamples with reproducible Lean check
 11. [Shah–Kiselev, Conjecture 8.6](shah-kiselev-valuation-8-6/README.md): exact p-adic valuation for every prime.
 12. [Elder–Kambites–Ostheimer, Conjecture 1](elder-kambites-ostheimer-cho-counter-conjecture-1/README.md): three Cho counters recognize the word problem of the rank-two free abelian group.
 13. [Venturi, Conjecture 5.2](venturi-irreducible-rank-two-5-2/README.md): irreducible circular synchronizing automata need not have a rank-two word.
+14. [Lidbetter–Lin, Conjecture 15](lidbetter-lin-hypergraph-search-conjecture-15/README.md): the optimal hypergraph search strategy may require unequal weights on equal-reward edges.
 
 ## Earlier batch: 10 of 10 formalized
 
