@@ -2,7 +2,7 @@
 
 These are source-matched proofs and counterexamples with reproducible Lean checks. A check verifies the formal statement and proof, not publication priority. Each proof directory identifies the source and documents the verification.
 
-## New batch: 8 of 30
+## New batch: 9 of 30
 
 1. [Carli–Carron–Schenato–Todescato, Conjecture IV.4](carli-carron-schenato-todescato-consensus-iv-4/README.md): counterexample to the consensus comparison.
 2. [Burcroff–Defant, Conjecture 7.3](burcroff-defant-permutation-powers-7-3/README.md): proof for permutation powers.
@@ -12,6 +12,8 @@ These are source-matched proofs and counterexamples with reproducible Lean check
 6. [Clay, Conjecture 3](clay-shelf-shuffle-harmonic-asymptotic/README.md): harmonic expected-score estimate, uniformly in deck and shelf counts. The earlier strategy-optimality proof is credited separately.
 7. [Brešar et al., Conjecture 3.3](bresar-isolation-game-conjecture-3-3/README.md): counterexample to the Staller-start bound; no assertion about the general Dominator-start bound.
 8. [Xiang–Zhao, Conjecture 2.1](xiang-zhao-triangular-maximal-comparison/README.md): counterexample to the maximal-operator comparison on a bounded-degree tree.
+
+9. [Hetyei, Conjecture 6.10](hetyei-novices-chance-6-10/README.md): exact threshold for the Novice’s Chance inequality.
 
 ## Earlier batch: 10 of 10 formalized
 

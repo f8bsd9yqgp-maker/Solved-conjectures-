@@ -1,0 +1,3 @@
+'Hetyei.novice_chance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hetyei.conjecture_simplified' depends on axioms: [propext, Classical.choice, Quot.sound]
+All exact rational seed inequalities checked.
