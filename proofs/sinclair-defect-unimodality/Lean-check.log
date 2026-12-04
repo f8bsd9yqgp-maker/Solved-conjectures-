@@ -1,0 +1,574 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+v4.19.0
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+[DefectArithmetic]
+'SinclairDefect.counts' depends on axioms: [propext]
+'SinclairDefect.numerical_hypotheses' depends on axioms: [propext]
+'SinclairDefect.valley_transfer' depends on axioms: [propext]
+[SinclairArithmetic]
+'SinclairArithmetic.rank27_margin' does not depend on any axioms
+'SinclairArithmetic.rank12_margin' does not depend on any axioms
+'SinclairArithmetic.samples_suffice' does not depend on any axioms
+'SinclairArithmetic.lift_inequality' depends on axioms: [propext, Quot.sound]
+'SinclairArithmetic.degree_four_conditional' depends on axioms: [propext, Quot.sound]
+[SinclairAverage]
+'SinclairAverage.average_range_eq_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairCauchy]
+SinclairCauchy.lean:49:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SinclairCauchy.coefficients_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairCyclic]
+'SinclairCyclic.map_space_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairCyclic.difference_image_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairCyclic.lean:151:31: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'SinclairCyclic.finrank_word_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairPairRank]
+'SinclairPairRank.pair_disjointness_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairRankOracle]
+'SinclairRankOracle.simple_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairRankOracle.total_rank_of_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairRankOracle.oracle_rank_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairRankOracle.base_submod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairRankOracle.base_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairRankOracle.lifted_submod' depends on axioms: [propext, Quot.sound]
+'SinclairRankOracle.rank_increase_at_independent' depends on axioms: [propext, Quot.sound]
+'SinclairRankOracle.rank_increase_at_dependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairTransfer]
+'SinclairTransfer.star_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairTransfer.radial_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairTransfer.dimension_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWeights]
+'SinclairWeights.pair_sum_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectCauchy]
+DefectCauchy.lean:14:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.cauchy_basis':
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectCauchy.lean:57:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.isolated_row':
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectCauchy.lean:92:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.difference_lower_of_onto':
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.cauchy_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.isolated_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.difference_lower_of_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairConcreteRank]
+'SinclairConcreteRank.simple_rank_concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairConcreteRank.explicit_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairFlats]
+SinclairFlats.lean:16:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.mem_whole':
+  [DecidableEq P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairFlats.lean:88:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.independent_flat':
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.dependent_flat_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.independent_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairFlats.lean:150:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.FiniteRank.insert_bound':
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.FiniteRank.closure_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.FiniteRank.closure_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.atom_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.eval_support_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.space_support_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.FiniteRank.closure_insert_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.FiniteRank.extend_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairOrbitWords]
+'SinclairOrbitWords.compress_letters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairOrbitWords.averaged_word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWeighted]
+SinclairWeighted.lean:53:0: warning: automatically included section variable(s) unused in theorem 'SinclairWeighted.atom_eval':
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairWeighted.pair_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWeighted.four_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairWeighted.lean:156:0: warning: automatically included section variable(s) unused in theorem 'SinclairWeighted.extend_depthB':
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairWeighted.lean:174:0: warning: automatically included section variable(s) unused in theorem 'SinclairWeighted.extend_validB':
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairWeighted.allB_length_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWordRank]
+'SinclairWordRank.complement_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWordRank.word_coefficients_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectProduct]
+DefectProduct.lean:57:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.atom3_eval':
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.actual_word_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+DefectProduct.lean:188:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.numerator_pos':
+  [Fintype B]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [DecidableEq B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.numerator_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.actual_word_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairLiftTransitions]
+'SinclairFlats.flat_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.full_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.lift_run_closed_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairLiftTransitions.lean:91:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.full_is_dependent_of_duplicate':
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.full_is_dependent_of_duplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.full_restrict_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairOriginalNormalization]
+'SinclairFlats.originalHilbert_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWeightedBounds]
+'SinclairWeighted.pair_relation_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairWeightedBounds.lean:82:0: warning: automatically included section variable(s) unused in theorem 'SinclairWeighted.support3_finrank':
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairWeighted.degree3_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWeighted.degree2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWeightedFour]
+'SinclairWeighted.four_relation_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWeighted.degree4_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectProjection]
+DefectProjection.lean:16:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.sumB_pair':
+  [Fintype A]
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.projected_radial_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairConcreteCyclic]
+'SinclairConcreteRank.liftSystem_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairConcreteRank.concrete_full_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairEquivariance]
+SinclairEquivariance.lean:7:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.projection_map_eq':
+  [Fintype P]
+  [DecidableEq P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] [DecidableEq P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairEquivariance.lean:27:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.flat_map_preserves':
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.liftForm_rank_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.word_equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairMarkedDifferences]
+'SinclairFlats.distinguished_joins_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.ordinary_differences_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.ordinary_radial_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWeightedExample]
+'SinclairWeightedExample.weighted_degree4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWeightedExample.weighted_example_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWeightedExample.weighted_example_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairDifferenceModel]
+SinclairDifferenceModel.lean:16:8: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.star_notOrd':
+  [Fintype I]
+  [Fintype O]
+  [DecidableEq I]
+  [DecidableEq O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [DecidableEq I] [DecidableEq O] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairDifferenceModel.lean:25:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starSet_card':
+  [Fintype I]
+  [Fintype O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairDifferenceModel.lean:30:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starSet_proj':
+  [Fintype I]
+  [Fintype O]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [Fintype G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.starFlat_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.difference_tag_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.difference_base_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairDifferenceModel.lean:134:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starProj_insert':
+  [Fintype I]
+  [Fintype O]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [Fintype G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.diff_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.diff_radial_on_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.starPull_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.starRes_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.starDiff_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairUniformBridge]
+'SinclairUniformBridge.flat_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairUniformBridge.code_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairUniformBridge.mkMarked_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairUniformBridge.mkMarked_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairUniformBridge.lean:232:29: warning: unused variable `an`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+SinclairUniformBridge.lean:232:40: warning: unused variable `bm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SinclairUniformBridge.atom_correspondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairBasisPull]
+SinclairBasisPull.lean:54:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starPull_inj':
+  [Fintype I]
+  [Fintype O]
+  [DecidableEq I]
+  [DecidableEq O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [DecidableEq I] [DecidableEq O] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.starBase_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.starPull_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairStarSymmetry]
+SinclairStarSymmetry.lean:20:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starPerm_rank':
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairStarSymmetry.lean:30:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starSet_permute':
+  [Fintype I]
+  [Fintype O]
+  [Fintype G]
+  [DecidableEq G]
+  gc
+  form
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [Fintype G] [DecidableEq G] gc form in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.flat_fixed_or_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.star_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairStarSymmetry.lean:169:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starAction_word':
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairStarSymmetry.lean:210:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.unstarRestar':
+  [Fintype I]
+  [Fintype O]
+  [DecidableEq I]
+  [DecidableEq O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [DecidableEq I] [DecidableEq O] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.starKernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairTransferComplete]
+SinclairTransferComplete.lean:19:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.star_pull_space':
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.lift_dimension_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectTransfer]
+DefectTransfer.lean:48:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.classical_full_image':
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectTransfer.lean:64:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.classical_res_image':
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.classical_diff_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+DefectTransfer.lean:137:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.marked_classical_le':
+  [DecidableEq I]
+  [DecidableEq O]
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [DecidableEq O] [CharZero F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+[SinclairConcreteBridge]
+SinclairConcreteBridge.lean:14:28: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+SinclairConcreteBridge.lean:14:28: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'SinclairConcreteBridge.outside_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairConcreteBridge.radial_correspondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairConcreteBridge.marked_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectDimension]
+DefectDimension.lean:11:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.kernel_monotone':
+  [FiniteDimensional F E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional F E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectDimension.lean:54:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.finrank_pi_pull':
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.defect_lift_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectSupport]
+DefectSupport.lean:22:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.extend3_grade':
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.eval3_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairCounterexample]
+SinclairCounterexample.lean:26:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SinclairCounterexample.sinclair_conjecture_B_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectClassical]
+'SinclairDefect.classical_project_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectGroups]
+'SinclairDefect.liftRankGeneric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.groupRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+DefectGroups.lean:136:8: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.ae_mem':
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectGroups.lean:138:8: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.be_mem':
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectGroups.lean:140:8: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.ce_mem':
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectGroups.lean:154:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.insertA_pair':
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectGroups.lean:158:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.insertB_pair':
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.pair_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.marked_of_prod_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectWordCount]
+DefectWordCount.lean:42:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.decode0_onto':
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.decode1_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.oneB_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairMatroidBridge]
+'SinclairFlats.FiniteRank.asMatroid_rank_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.paper_sourceRadial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairCounterexample.sinclair_conjecture_B_mathlib' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectLower]
+DefectLower.lean:19:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.project_from_trim':
+  [Fintype B]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [DecidableEq B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.product_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectVectorRank]
+DefectVectorRank.lean:14:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.columns_mono':
+  [FiniteDimensional F V]
+  [Fintype P]
+  [DecidableEq P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional F V] [Fintype P] [DecidableEq P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectVectorRank.lean:62:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.columns_singleton':
+  [FiniteDimensional F V]
+  [Fintype P]
+  [DecidableEq P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional F V] [Fintype P] [DecidableEq P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.vectorClosure_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.vectorRank_two_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectCone]
+DefectCone.lean:26:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.graph_flat_columns':
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.graph_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.graph_flat_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+DefectCone.lean:124:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.cone_nonparallel':
+  [Fintype K]
+  [DecidableEq K]
+  [Fintype P]
+  [DecidableEq P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] [Fintype P] [DecidableEq P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.cone_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+DefectCone.lean:183:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.under_mem':
+  [Field K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectCone.lean:186:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.image_under':
+  [FiniteDimensional K V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectCone.lean:205:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.closure_cols':
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.cone_noapex_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.coneGraph_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.apex_flat_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.apex_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectUpper]
+'SinclairDefect.product_upper5' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectConeCount]
+DefectConeCount.lean:34:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.no_apex_graph':
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectConeCount.lean:98:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.homCard':
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.cone_flat_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectValley]
+'SinclairDefect.weighted_valley_of_flat_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectBridge]
+DefectBridge.lean:19:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.groupWeight_pos':
+  [DecidableEq A]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectBridge.lean:20:37: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+DefectBridge.lean:20:37: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+DefectBridge.lean:22:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.groupWeight_real':
+  [DecidableEq A]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectBridge.lean:32:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.grpC':
+  [DecidableEq A]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.extend_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.top_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.radial_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectAssemble]
+DefectAssemble.lean:95:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.classical_prod_nozero':
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.marked_defect_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectReduction]
+DefectReduction.lean:16:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.copies_gt':
+  [DecidableEq A]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.defect_counterexample_of_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.defect_mathlib_of_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectConeBridge]
+'SinclairDefect.theta_cone_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectTheta]
+DefectTheta.lean:20:8: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.repeatMap_apply':
+  [Fintype I]
+  [Fintype P]
+  [DecidableEq P]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype P] [DecidableEq P] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectTheta.lean:23:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.repeat_inj':
+  [Fintype I]
+  [Fintype P]
+  [DecidableEq P]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype P] [DecidableEq P] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectTheta.lean:41:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.extend_eval_inside':
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectTheta.lean:44:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.extend_eval_outside':
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectTheta.lean:63:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.local_range':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+DefectTheta.lean:105:0: warning: automatically included section variable(s) unused in theorem 'SinclairDefect.ker_local_mem':
+  [Fintype P]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairDefect.parallel_path_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectThetaFlats]
+'SinclairDefect.theta_rank_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.theta_flat_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectThetaCount]
+DefectThetaCount.lean:77:4: warning: 'change a.card = ns s i ↔ a ∈ u' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'SinclairDefect.theta_layer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.validLayer_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.valid_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+[DefectFinal]
+SinclairDefect.sinclair_conjecture_C_false :
+  let S := counterexampleRank;
+  let M := S.asMatroid;
+  M.E = Set.univ ∧
+    M.eRank = 87 ∧
+      (∀ (s : Finset CounterexampleGround), #s ≤ 2 → M.Indep ↑s) ∧
+        (∀ (s : Finset CounterexampleGround),
+            M.eRk ↑s = ↑(S.rank s) ∧ M.closure ↑s = ↑(SinclairFlats.closure S.rank s)) ∧
+          ¬UnimodalThrough (originalDefect S) 87
+SinclairDefect.concrete_defect_valley :
+  originalDefect counterexampleRank 6 < originalDefect counterexampleRank 5 ∧
+    originalDefect counterexampleRank 6 < originalDefect counterexampleRank 7
+'SinclairDefect.concrete_defect_valley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.coneTheta_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairDefect.sinclair_conjecture_C_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean build succeeded: 53 files.

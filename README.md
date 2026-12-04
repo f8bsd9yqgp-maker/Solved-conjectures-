@@ -1,5 +1,13 @@
 # Solved Conjectures and Solved Math
 
+## Sinclair’s defect-unimodality conjecture (Conjecture C)
+
+A simple rank-87 matroid has `δ₆ < δ₅` and `δ₆ < δ₇`, disproving defect unimodality. The Lean 4 proof checks the concrete matroid, its starting flat counts, and the strict inequalities in the published flat-coordinate formulation, without admitted lemmas or custom axioms.
+
+[Proof and reproduction guide](proofs/sinclair-defect-unimodality/README.md) · [Final Lean theorem](proofs/sinclair-defect-unimodality/DefectFinal.lean) · [Clean build and axiom audit](proofs/sinclair-defect-unimodality/Lean-check.log) · [Original conjecture](https://arxiv.org/html/2608.18519v2)
+
+AI-assisted proof development and formalization, 4 December 2026. Independent review and priority remain unverified.
+
 ## Sinclair’s radial Hilbert-series log-concavity conjecture (Conjecture B)
 
 A simple rank-27 matroid violates log-concavity at differential degree four: `h₄² < h₃h₅`. Lean verifies the unweighted counterexample end to end, including its rank and closure, with no custom axioms or admitted lemmas.
