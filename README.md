@@ -1,5 +1,13 @@
 # Solved Conjectures and Solved Math
 
+## Queen Domination Completion (Conjecture 23)
+
+The minimum chessboard domination queen completion problem is NP-complete for explicitly represented boards or unary side length. Lean checks the reduction and the certificate verifier; source hardness is the published Numerical Matching with Target Sums theorem. NP membership for the sparse binary-only encoding is not established here.
+
+[Written proof and reproduction guide](proofs/queen-domination-completion/README.md) · [Lean source](proofs/queen-domination-completion/QueenDominationCompletion.lean) · [Compilation log](proofs/queen-domination-completion/QueenDominationCompilation.txt) · [Original conjecture](https://doi.org/10.1007/s40687-024-00492-5)
+
+AI-assisted proof development and formalization, 4 December 2026. Independent review and priority remain unverified.
+
 ## Pure-state Wigner negativity
 
 Every pure state of finite spin $j>0$ has a self-dual spherical Wigner function that is strictly negative on an open region of the sphere. The manuscript also gives an explicit lower bound on the integrated negative volume at each spin.

@@ -1,0 +1,1 @@
+39 instances, 26,368,327 board squares, 23 matching yes instances. All assertions passed.

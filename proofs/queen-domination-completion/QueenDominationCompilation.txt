@@ -1,0 +1,70 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib v4.19.0
+$ lake env lean QueenDominationCompletion.lean
+QueenDominationCompletion.lean:274:58: warning: unused variable `hNK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+QueenDominationCompletion.lean:327:23: warning: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QueenDominationCompletion.lean:327:23: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QueenDominationCompletion.card_lines_hit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.protectedSquares_force_required_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QueenDominationCompletion.free_line_contains_preplaced_queen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QueenDominationCompletion.outside_required_lines_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.matching_injective_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.numericalMatching_iff_queenCompletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QueenDominationCompletion.queenCompletion_reduction_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QueenDominationCompletion.queenCompletion_certificate_board_bound' depends on axioms: [propext, Quot.sound]
+'QueenDominationCompletion.shift_board' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.numericalMatching_iff_original_queenCompletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QueenDominationCompletion.verifyExact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.queenCompletion_memNP_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+QueenDominationCompletion.lean:896:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QueenDominationCompletion.enumerate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.buildPlacement_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.buildPlacement_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.buildPlacement_unary_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.encodeReduction_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.protected_union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.coordinates_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.board_size_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.verify_correct' depends on axioms: [propext, Quot.sound]
+'QueenDomination.Cost.certificate_bits_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+QueenDominationCompletion.lean:1352:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'QueenDomination.Cost.checkedVerifyWork_value' depends on axioms: [propext, Quot.sound]
+'QueenDomination.Cost.checkedVerifyWork_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.reductionBoardWork_bound' depends on axioms: [propext, Quot.sound]
+'QueenDomination.Cost.reduction_output_encoding_bound' depends on axioms: [propext, Quot.sound]
+'QueenDomination.Cost.decodeCertificate_roundtrip' depends on axioms: [propext, Quot.sound]
+'QueenDomination.Cost.decodeCertificate_bound' depends on axioms: [propext, Quot.sound]
+QueenDominationCompletion.lean:1609:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QueenDomination.Cost.actualAttack_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.actualSame_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.actualWithin_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.preplacementActual_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.actualVerify_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.actualVerify_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.verifyEncoded_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.verifyEncoded_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.queenCompletion_memNP_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.decodeInput_roundtrip' depends on axioms: [propext, Quot.sound]
+'QueenDomination.Cost.checkSerialized_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDomination.Cost.checkSerialized_verifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.verify_zeroBased_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.verifier_full_board' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QueenDominationCompletion.queenCompletion_memNP_encoded' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lean exit status: 0
