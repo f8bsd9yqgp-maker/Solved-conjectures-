@@ -1,5 +1,13 @@
 # Solved Conjectures and Solved Math
 
+## Polynomial-time graph-or-complement domination
+
+For any n-vertex graph, a deterministic O(n⁴)-time algorithm finds a dominating set of at most ⌊√n⌋ vertices in the graph or its complement and identifies a valid side. It answers the one-side search interpretation of the algorithmic conjecture using the interpretation of Theorem 2.7 in Arumugam, Hegde, and Kulamarva's paper; it does not classify both sides independently. Lean checks the executable's output and update bound, with a separate bound on the witness scans.
+
+[Proof and prior art](proofs/complement-domination/Proof.md) · [Lean source](proofs/complement-domination/ComplementDomination.lean) · [Reproduction guide](proofs/complement-domination/README.md) · [Compilation and axiom log](proofs/complement-domination/Lean-audit.txt) · [Original paper](https://doi.org/10.1007/s12044-025-00850-5)
+
+AI-assisted proof development and formalization, 4 December 2026. Independent review and priority remain unverified.
+
 ## Queen Domination Completion (Conjecture 23)
 
 The minimum chessboard domination queen completion problem is NP-complete for explicitly represented boards or unary side length. Lean checks the reduction and the certificate verifier; source hardness is the published Numerical Matching with Target Sums theorem. NP membership for the sparse binary-only encoding is not established here.

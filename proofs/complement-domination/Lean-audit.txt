@@ -1,0 +1,12 @@
+$ lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+$ git describe --tags --exact-match HEAD  # mathlib checkout
+v4.19.0
+$ lake env lean /absolute/path/to/ComplementDomination.lean
+'ComplementDomination.move_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComplementDomination.partition_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComplementDomination.solve_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComplementDomination.solve_scanProbeBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComplementDomination.solveMatrix_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+((false, {2, 0}), 4)
+((true, {0}), 0)
