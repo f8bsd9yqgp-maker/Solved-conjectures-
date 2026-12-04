@@ -1,0 +1,259 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib revision: c44e0c8ee63ca166450922a373c7409c5d26b00b
+[SinclairArithmetic]
+'SinclairArithmetic.rank27_margin' does not depend on any axioms
+'SinclairArithmetic.rank12_margin' does not depend on any axioms
+'SinclairArithmetic.samples_suffice' does not depend on any axioms
+'SinclairArithmetic.lift_inequality' depends on axioms: [propext, Quot.sound]
+'SinclairArithmetic.degree_four_conditional' depends on axioms: [propext, Quot.sound]
+[SinclairAverage]
+'SinclairAverage.average_range_eq_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairCauchy]
+SinclairCauchy.lean:49:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SinclairCauchy.coefficients_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairCyclic]
+'SinclairCyclic.map_space_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairCyclic.difference_image_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairCyclic.lean:151:31: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'SinclairCyclic.finrank_word_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairDifferenceSymmetry]
+'SinclairDifferenceSymmetry.zero_differences_iff_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairNumbers]
+'SinclairNumbers.sample_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairPairRank]
+'SinclairPairRank.pair_disjointness_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairRankOracle]
+'SinclairRankOracle.simple_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairRankOracle.total_rank_of_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairRankOracle.oracle_rank_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairRankOracle.base_submod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairRankOracle.base_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairRankOracle.lifted_submod' depends on axioms: [propext, Quot.sound]
+'SinclairRankOracle.rank_increase_at_independent' depends on axioms: [propext, Quot.sound]
+'SinclairRankOracle.rank_increase_at_dependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairTransfer]
+'SinclairTransfer.star_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairTransfer.radial_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairTransfer.dimension_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWeights]
+'SinclairWeights.pair_sum_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairConcreteRank]
+'SinclairConcreteRank.simple_rank_concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairConcreteRank.explicit_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairFlats]
+SinclairFlats.lean:16:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.mem_whole':
+  [DecidableEq P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairFlats.lean:88:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.independent_flat':
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.dependent_flat_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.independent_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairFlats.lean:150:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.FiniteRank.insert_bound':
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.FiniteRank.closure_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.FiniteRank.closure_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.atom_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.eval_support_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.space_support_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.FiniteRank.closure_insert_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.FiniteRank.extend_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairOrbitWords]
+'SinclairOrbitWords.compress_letters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairOrbitWords.averaged_word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWeighted]
+SinclairWeighted.lean:53:0: warning: automatically included section variable(s) unused in theorem 'SinclairWeighted.atom_eval':
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairWeighted.pair_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWeighted.four_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairWeighted.lean:156:0: warning: automatically included section variable(s) unused in theorem 'SinclairWeighted.extend_depthB':
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairWeighted.lean:174:0: warning: automatically included section variable(s) unused in theorem 'SinclairWeighted.extend_validB':
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairWeighted.allB_length_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWordRank]
+'SinclairWordRank.complement_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWordRank.word_coefficients_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairLiftTransitions]
+'SinclairFlats.flat_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.full_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.lift_run_closed_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairLiftTransitions.lean:91:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.full_is_dependent_of_duplicate':
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.full_is_dependent_of_duplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.full_restrict_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairOriginalNormalization]
+'SinclairFlats.originalHilbert_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWeightedBounds]
+'SinclairWeighted.pair_relation_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairWeightedBounds.lean:82:0: warning: automatically included section variable(s) unused in theorem 'SinclairWeighted.support3_finrank':
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairWeighted.degree3_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWeighted.degree2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWeightedFour]
+'SinclairWeighted.four_relation_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWeighted.degree4_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairConcreteCyclic]
+'SinclairConcreteRank.liftSystem_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairConcreteRank.concrete_full_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairEquivariance]
+SinclairEquivariance.lean:7:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.projection_map_eq':
+  [Fintype P]
+  [DecidableEq P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] [DecidableEq P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairEquivariance.lean:27:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.flat_map_preserves':
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.liftForm_rank_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.word_equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairMarkedDifferences]
+'SinclairFlats.distinguished_joins_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.ordinary_differences_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.ordinary_radial_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairWeightedExample]
+'SinclairWeightedExample.weighted_degree4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWeightedExample.weighted_example_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairWeightedExample.weighted_example_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairDifferenceModel]
+SinclairDifferenceModel.lean:16:8: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.star_notOrd':
+  [Fintype I]
+  [Fintype O]
+  [DecidableEq I]
+  [DecidableEq O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [DecidableEq I] [DecidableEq O] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairDifferenceModel.lean:25:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starSet_card':
+  [Fintype I]
+  [Fintype O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairDifferenceModel.lean:30:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starSet_proj':
+  [Fintype I]
+  [Fintype O]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [Fintype G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.starFlat_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.difference_tag_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.difference_base_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairDifferenceModel.lean:134:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starProj_insert':
+  [Fintype I]
+  [Fintype O]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [Fintype G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.diff_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.diff_radial_on_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.starPull_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.starRes_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.starDiff_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairUniformBridge]
+'SinclairUniformBridge.flat_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairUniformBridge.code_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairUniformBridge.mkMarked_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairUniformBridge.mkMarked_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairUniformBridge.lean:232:29: warning: unused variable `an`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+SinclairUniformBridge.lean:232:40: warning: unused variable `bm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SinclairUniformBridge.atom_correspondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairBasisPull]
+SinclairBasisPull.lean:54:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starPull_inj':
+  [Fintype I]
+  [Fintype O]
+  [DecidableEq I]
+  [DecidableEq O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [DecidableEq I] [DecidableEq O] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.starBase_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.starPull_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairStarSymmetry]
+SinclairStarSymmetry.lean:20:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starPerm_rank':
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairStarSymmetry.lean:30:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starSet_permute':
+  [Fintype I]
+  [Fintype O]
+  [Fintype G]
+  [DecidableEq G]
+  gc
+  form
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [Fintype G] [DecidableEq G] gc form in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.flat_fixed_or_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.star_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+SinclairStarSymmetry.lean:169:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.starAction_word':
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+SinclairStarSymmetry.lean:210:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.unstarRestar':
+  [Fintype I]
+  [Fintype O]
+  [DecidableEq I]
+  [DecidableEq O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype O] [DecidableEq I] [DecidableEq O] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.starKernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairTransferComplete]
+SinclairTransferComplete.lean:19:0: warning: automatically included section variable(s) unused in theorem 'SinclairFlats.star_pull_space':
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'SinclairFlats.lift_dimension_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairConcreteBridge]
+SinclairConcreteBridge.lean:14:28: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+SinclairConcreteBridge.lean:14:28: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'SinclairConcreteBridge.outside_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairConcreteBridge.radial_correspondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairConcreteBridge.marked_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairCounterexample]
+SinclairCounterexample.lean:26:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SinclairCounterexample.sinclair_conjecture_B_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+[SinclairMatroidBridge]
+'SinclairFlats.FiniteRank.asMatroid_rank_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairFlats.paper_sourceRadial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinclairCounterexample.sinclair_conjecture_B_mathlib' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean build succeeded: 31 files.

@@ -1,5 +1,13 @@
 # Solved Conjectures and Solved Math
 
+## Sinclair’s radial Hilbert-series log-concavity conjecture (Conjecture B)
+
+A simple rank-27 matroid violates log-concavity at differential degree four: `h₄² < h₃h₅`. Lean verifies the unweighted counterexample end to end, including its rank and closure, with no custom axioms or admitted lemmas.
+
+[Proof and reproduction guide](proofs/sinclair-log-concavity/README.md) · [Main Lean theorem](proofs/sinclair-log-concavity/SinclairMatroidBridge.lean) · [Clean build and axiom audit](proofs/sinclair-log-concavity/CheckedCleanFinal.txt) · [Original conjecture](https://arxiv.org/html/2608.18519v2)
+
+AI-assisted proof development and formalization, 4 December 2026. Independent review and priority remain unverified.
+
 ## Polynomial-time graph-or-complement domination
 
 For any n-vertex graph, a deterministic O(n⁴)-time algorithm finds a dominating set of at most ⌊√n⌋ vertices in the graph or its complement and identifies a valid side. It answers the one-side search interpretation of the algorithmic conjecture using the interpretation of Theorem 2.7 in Arumugam, Hegde, and Kulamarva's paper; it does not classify both sides independently. Lean checks the executable's output and update bound, with a separate bound on the witness scans.
