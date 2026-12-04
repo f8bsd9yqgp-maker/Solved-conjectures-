@@ -1,5 +1,13 @@
 # Solved Conjectures and Solved Math
 
+## Sharp edge density for iterated layerings
+
+For each integer `k ≥ 2`, the supremum of edges per vertex among nonempty finite simple graphs with `lay₂(G) ≤ k` is `2^(k−2)`. A categorical product of paths and a star approaches the bound, settling the exponential-dependence question after Lemma 3.16 of *Iterated Treewidth*. Lean checks the original recursive parameter, the upper bound, and sharpness.
+
+[Proof and reproduction guide](proofs/iterated-layering-density/README.md) · [Lean 4 source](proofs/iterated-layering-density/LayerDensity.lean) · [Clean check and axiom audit](proofs/iterated-layering-density/LEAN-AUDIT.txt) · [Original open question](https://arxiv.org/html/2612.04784v1#S3.SS5)
+
+AI-assisted proof development and formalization, 4 December 2026. Independent review and priority remain unverified.
+
 ## Sinclair’s defect-unimodality conjecture (Conjecture C)
 
 A simple rank-87 matroid has `δ₆ < δ₅` and `δ₆ < δ₇`, disproving defect unimodality. The Lean 4 proof checks the concrete matroid, its starting flat counts, and the strict inequalities in the published flat-coordinate formulation, without admitted lemmas or custom axioms.
