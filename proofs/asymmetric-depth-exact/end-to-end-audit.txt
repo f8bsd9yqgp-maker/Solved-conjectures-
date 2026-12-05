@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib: v4.19.0
+'LeanVerified.no_rank_27' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'LeanVerified.exact_unrounded_open_question_2' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]

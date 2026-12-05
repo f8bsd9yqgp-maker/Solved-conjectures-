@@ -1,0 +1,5 @@
+'count64_bv' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+
+real	0m23.312s
+user	0m22.046s
+sys	0m1.252s

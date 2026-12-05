@@ -1,5 +1,13 @@
 # Solved Conjectures and Solved Math
 
+## Exact asymmetric depth below half density
+
+A known 50-vertex graph from Spence’s census has 525 edges (density 3/7) and asymmetric depth exactly 24. It attains the unrounded expression in Theorem 5.1, giving a finite example for Open Question 2. This does not assert an arbitrarily sparse family. Lean 4 checks the exact result end to end using its native evaluator, without admits or custom axioms.
+
+[Proof and rebuild guide](proofs/asymmetric-depth-exact/README.md) · [Lean theorem](proofs/asymmetric-depth-exact/EndToEnd.lean) · [Axiom audit](proofs/asymmetric-depth-exact/end-to-end-audit.txt) · [Original question](https://arxiv.org/html/2612.05515v1#S6)
+
+AI-assisted verification, 5 December 2026. Independent review and priority remain unverified.
+
 ## Sharp edge density for iterated layerings
 
 For each integer `k ≥ 2`, the supremum of edges per vertex among nonempty finite simple graphs with `lay₂(G) ≤ k` is `2^(k−2)`. A categorical product of paths and a star approaches the bound, settling the exponential-dependence question after Lemma 3.16 of *Iterated Treewidth*. Lean checks the original recursive parameter, the upper bound, and sharpness.

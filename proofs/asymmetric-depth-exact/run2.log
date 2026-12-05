@@ -1,0 +1,5 @@
+'no2' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+
+real	5m48.446s
+user	5m46.703s
+sys	0m0.163s

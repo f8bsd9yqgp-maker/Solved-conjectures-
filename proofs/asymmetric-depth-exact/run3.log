@@ -1,0 +1,5 @@
+'no3' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+
+real	12m42.162s
+user	12m39.035s
+sys	0m0.261s
