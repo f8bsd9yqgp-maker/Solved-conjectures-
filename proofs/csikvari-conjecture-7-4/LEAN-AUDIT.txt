@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib: v4.19.0
+'Csikvari74.counterexample_at_eight' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Csikvari74.matching_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Csikvari74.corona_four_valid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Csikvari74.matching_eval' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Csikvari74.corona_four_eval' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Csikvari74.disproof' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

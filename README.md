@@ -1,5 +1,13 @@
 # Solved Conjectures and Solved Math
 
+## Csikvári’s Conjecture 7.4 (permutation Tutte minimization)
+
+Two disjoint edges score 1, below the proposed four-vertex path minimizer’s 49/36. Lean checks the disproof as stated and a second counterexample on eight vertices. The finite checks use Lean’s native evaluator, with no admitted lemmas or custom axioms. This does not settle a connected-only or asymptotic variant.
+
+[Proof and reproduction guide](proofs/csikvari-conjecture-7-4/README.md) · [Lean theorem](proofs/csikvari-conjecture-7-4/Csikvari74.lean) · [Axiom audit](proofs/csikvari-conjecture-7-4/LEAN-AUDIT.txt) · [Original statement](https://arxiv.org/html/2502.19196v2#S7)
+
+AI-assisted proof and verification, 5 December 2026. No priority claim.
+
 ## Exact asymmetric depth below half density
 
 A known 50-vertex graph from Spence’s census has 525 edges (density 3/7) and asymmetric depth exactly 24. It attains the unrounded expression in Theorem 5.1, giving a finite example for Open Question 2. This does not assert an arbitrarily sparse family. Lean 4 checks the exact result end to end using its native evaluator, without admits or custom axioms.
