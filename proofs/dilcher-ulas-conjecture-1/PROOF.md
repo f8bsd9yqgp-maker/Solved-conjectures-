@@ -1,0 +1,14 @@
+# Dilcher–Ulas, published Conjecture 1 (arXiv Conjecture 3.6)
+Source: https://math.colgate.edu/~integers/w8/w8.pdf, INTEGERS 22 (2022), A8, p.10; https://arxiv.org/html/2008.13475. Authors ask whether for every m=2^µ, µ≥1, and every positive d, the polynomial F_(m,n)=Σ_(j=0)^n C(n,j) z^{C(j,m)} is divisible by z^d+1 for infinitely many n. The journal proves the divisor assertion for d having no odd prime factor below m; the argument below includes every d and gives an explicit progression.
+
+Let U=1·3·5·…·(2m−1), T=mdU, L=2d m!. If 0<r<m, write r=2^s u with u odd. Then s<µ and u|U, so 2dr|T. Thus C(T,r)=(T/r) C(T−1,r−1) is divisible by 2d. On the other hand C(T,m)=dU C(T−1,m−1) is congruent to d modulo 2d: the lower µ binary digits of T−1 and m−1 are all ones, and Lucas gives C(T−1,m−1) odd. Vandermonde now gives C(j+T,m)≡C(j,m)+d (mod 2d) for every j≥0.
+
+For any sufficiently large positive ℓ, set n=Lℓ+m−1−T. This n is odd, since L,m,T are all even. Fix 0≤j≤n. For every i=0,…,m−1, the integer n−j−i is congruent modulo L to −(j+T−(m−1−i)), directly from the definition of n. The products of these factors are therefore congruent modulo L; the m negatives contribute sign +1 and the reflected term indices permute the product. Since those products are m! C(n−j,m) and m! C(j+T,m), one can cancel m! in the divisibility relation by L, yielding C(n−j,m)≡C(j+T,m)≡C(j,m)+d (mod 2d). This argument is valid even for an index below m, since a falling factorial then contains a zero factor.
+
+Pair polynomial terms indexed by j and n−j (no fixed point because n is odd). Their coefficients C(n,j) agree. In the quotient by z^d+1, the relation z^d=−1 gives z^{2d}=1. The two paired exponents differ by d modulo 2d, so their powers are negatives of each other. Every paired sum vanishes, proving z^d+1 divides F_(m,n). The progression n=Lℓ+m−1−T supplies arbitrarily large n.
+
+## Verification and prior-art checks
+
+The exact polynomial and all quantifiers are verified in `DilcherUlasConj36.lean` with Lean and mathlib 4.19.0. Run `lake env lean -j 1 -DwarningAsError=true /absolute/path/DilcherUlasConj36.lean` from a matching mathlib checkout; if dependencies are not cached, fetch `Mathlib.Data.Nat.Choose.Lucas`, `Mathlib.Data.Nat.Choose.Vandermonde`, and `Mathlib.Data.Nat.Choose.Mul`. The theorem is `DilcherUlasDivisibility.dilcher_ulas_conjecture_3_6`. See the axiom audit in `lean-check.txt`.
+
+Targeted literature and full repository searches found the source and its restricted Proposition 3 / Corollary 2, not an earlier full proof of this assertion. Both GitHub recursive trees were reread at publication: user a20fcb48b3173ce543ceb7ac34ee1ad617223496 (1047 entries) and competitor f80374b50ee926c3324ab5b2e51ea6b87f142292 (22489 entries), both untruncated. The earlier Conjecture 2 folder addresses a different statement. The older full repository archives were also checked for the exact authors/title and paper identifier.
