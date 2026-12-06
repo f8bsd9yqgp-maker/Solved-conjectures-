@@ -1,0 +1,5 @@
+Lean 4.19.0 + mathlib v4.19.0; warningAsError=true; exact finite rows via native_decide.
+83221cd24eca7acb570064433693b81506756090b06f24880839e17ba5cd1e59  /workspace/scratch/7d6f44c50cf9/batch30/new-comb/kuszmaul/Kuszmaul.lean
+'Kuszmaul.conjecture_4_2_false' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Kuszmaul.conjecture_4_3_false' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+EXIT=0
