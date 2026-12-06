@@ -1,0 +1,17 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+v4.19.0
+'SigmaGraph.repeat_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGraph.literal_pair_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGraph.counts_odd_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGraph.profile0_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGraph.profile1_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGraph.profile2A_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGraph.profile2B_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGraph.profile3_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnorSigma.parity_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnorSigma.parity_maximum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGraph.conjecture10_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGraph.conjecture10_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGraph.conjecture10_maximizers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaGraph.conjecture10_alternate_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
