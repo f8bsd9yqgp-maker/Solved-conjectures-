@@ -1,0 +1,16 @@
+# Lean audit: determinants and affine-cell modules compiled to fresh local oleans, then exact bridge checked against them.
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+v4.19.0
+TyszkaDet.lean:177:46: warning: try 'simp at h' instead of 'simpa using h'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Tyszka.partial_incidence_det_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tyszka.all_square_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tyszka.conjecture4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tyszka.normalized_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TyszkaCell.simultaneous_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TyszkaCell.real_repair_of_corner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TyszkaBridge.lean:47:52: warning: 'change ⊤ ≤ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'TyszkaCell.real_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TyszkaCell.conjecture5_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TyszkaCell.conjecture5_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
