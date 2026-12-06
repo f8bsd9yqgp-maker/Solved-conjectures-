@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+v4.19.0
+'YaqubiTable.coefficient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YaqubiTable.yaqubi_farrokhi_zoeram_conjecture_2_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
