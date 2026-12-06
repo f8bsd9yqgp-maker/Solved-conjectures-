@@ -1,0 +1,13 @@
+# Counterexample to the literal reverse-mex criterion (Conjecture 1)
+
+Source: [Larsson, Manabe, and Miyadera, *A Subtraction Nim with a Pass*, §4.1](https://arxiv.org/html/2605.14321v1#S4.SS1). This proof concerns ordinary subtraction play (no pass) with S = {3, 6, 10}. Definition 8 gives reverse-mex without an eventual-only restriction. Definitions 12–13 do use periodic wrapping when specifying the condition in Conjecture 1. The counterexample satisfies the condition nonvacuously and violates Definition 8. It does not refute a reformulation about eventual reverse-mex.
+
+**Actual Grundy sequence.** In positions 0–11 it is 0 0 0 1 1 1 2 2 2 0 3 3. For positions 12 onward it repeats the period-13 block 1 0 0 2 1 1 0 2 2 1 0 3 2. To prove this everywhere, check the ordinary mex recurrence on 0–34 (using only legal subtractions). For n ≥ 35, reduce to k = 22 + (n−22) mod 13. Both positions and all their predecessors are in the periodic part, so the computed nimbers coincide. Strong induction gives uniqueness of the Grundy recurrence.
+
+**The condition holds.** Representatives of periodic losing positions in 12–24 are 13, 14, 18 and 22. The minimal positive numbers of backward 3-steps to a losing residue are 4, 3, 3 and 3, respectively. Only 13 qualifies for the even-at-least-4 condition. At this position, w+s3−s1 = 20 has nimber 2 and w+s3−3s1 = 14 has nimber 0. All translations by multiples of 13 inherit this. Even if the wording includes nonperiodic losing positions w = 0, 1, 2, 9 with backward positions wrapped into the tail as required, their respective distances are 4, 3, 2 and 3; the qualifying w = 0 has the same wrapped checks as w = 13. Thus the condition holds even under that broader reading.
+
+**Reverse-mex fails.** At heap 5 the actual value is 1. The values at 8, 11, and 15 are 2, 3 and 2, respectively. All are nonzero, so their mex is 0.
+
+**Lean replay.** Run lean --version, then lean ReverseMex.lean with Lean 4.19.0 (no mathlib needed). ReverseMex.disproof checks the complete actual recurrence, period, literal condition, and failure at a positive heap. ReverseMex.unique_grundy checks uniqueness. The modular arithmetic and induction cover all heap sizes; numerical checks certify finite base tables, not an unbounded empirical search. No admits or custom axioms. Lean.ofReduceBool is used for finite native evaluation.
+
+**Novelty.** Exact paper, title, author, counterexample and conjecture-number queries, plus both solved-conjectures repositories, did not show an earlier resolution of Conjecture 1. Existing discussion of Conjecture 2 is distinct. No claim of exhaustive priority.

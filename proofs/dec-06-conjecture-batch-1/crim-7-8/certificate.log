@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+v4.19.0
+'CrimBoundary.P_basic' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'CrimBoundary.conjecture7' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'CrimBoundary.conjecture8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

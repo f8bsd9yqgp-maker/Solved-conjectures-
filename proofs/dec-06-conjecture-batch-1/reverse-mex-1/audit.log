@@ -1,0 +1,2 @@
+'ReverseMex.disproof' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'ReverseMex.unique_grundy' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
