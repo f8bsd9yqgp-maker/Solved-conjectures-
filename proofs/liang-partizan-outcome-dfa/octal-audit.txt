@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+v4.19.0
+'OctalDFA.win_game_equation' depends on axioms: [propext, Quot.sound]
+'OctalDFA.game_outcome_unique' depends on axioms: [propext, Quot.sound]
+'OctalDFA.no_correct_outcome_DFA' depends on axioms: [propext, Classical.choice, Quot.sound]
