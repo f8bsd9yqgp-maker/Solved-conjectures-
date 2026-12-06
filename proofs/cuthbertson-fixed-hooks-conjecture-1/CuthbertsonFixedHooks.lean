@@ -2,6 +2,7 @@ import Mathlib.Combinatorics.Enumerative.Partition
 import Mathlib.Data.Fintype.Card
 import Mathlib.Tactic.NormNum
 import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.Data.Multiset.Sort
 
 open Multiset
 
@@ -260,10 +261,127 @@ theorem conjecture_1_positive (N m k : ℕ) (hm : 2 ≤ m) (hk : m ≤ k)
     (hn : m-1 ≤ N) : Fintype.card (Hook N m k) < Fintype.card (Marked N (m-1)) :=
   Fintype.card_lt_of_injective_of_not_mem _ (inj_injective hm) (not_in_range hm hk hn)
 
+/-- The Ferrers row lengths in decreasing order. -/
+def rows {N : ℕ} (p : Nat.Partition N) : List ℕ := p.parts.sort (· ≥ ·)
+
+lemma rows_len {N : ℕ} (p : Nat.Partition N) : (rows p).length = p.parts.card :=
+  Multiset.length_sort _
+
+private lemma le_row_iff {L : List ℕ} (hL : L.Sorted (· ≥ ·)) (i : Fin L.length) (b : ℕ) :
+    b ≤ L.get i ↔ i.val < ge (L : Multiset ℕ) b := by
+  induction L with
+  | nil => exact (Nat.not_lt_zero i.val i.isLt).elim
+  | cons a L ih =>
+    change List.Pairwise (· ≥ ·) (a::L) at hL
+    rw [List.pairwise_cons] at hL
+    obtain ⟨ha,hls⟩ := hL
+    change b ≤ (a::L).get i ↔ i.val < ge (a ::ₘ (L:Multiset ℕ)) b
+    rw [ge_cons]
+    by_cases hb : b ≤ a
+    · simp only [if_pos hb]
+      cases i using Fin.cases with
+      | zero => simp [hb]
+      | succ j =>
+        change b ≤ L.get j ↔ j.val+1 < ge (L:Multiset ℕ) b + 1
+        rw [ih hls]
+        omega
+    · simp only [if_neg hb,add_zero]
+      have hzero : ge (L:Multiset ℕ) b = 0 := by
+        unfold ge
+        rw [Multiset.filter_eq_nil.mpr]
+        · simp
+        · intro a' ha'
+          have h := ha a' (by exact ha')
+          omega
+      rw [hzero]
+      constructor
+      · intro h
+        have hj : (a::L).get i ∈ a::L := List.get_mem _ _
+        rcases List.mem_cons.mp hj with hEq|hm
+        · omega
+        · have h' := ha _ hm
+          omega
+      · omega
+
+/-- The row length equals its two threshold conditions in the sorted Ferrers diagram. -/
+lemma rows_threshold {N : ℕ} (p : Nat.Partition N) (i : Fin p.parts.card) (s : ℕ) :
+    (rows p).get (Fin.cast (rows_len p).symm i) = s ↔
+      ge p.parts (s+1) ≤ i.val ∧ i.val < ge p.parts s := by
+  have hL := Multiset.sort_sorted (· ≥ ·) p.parts
+  change (rows p).Sorted (· ≥ ·) at hL
+  let j := Fin.cast (rows_len p).symm i
+  have h1 := le_row_iff hL j s
+  have h2 := le_row_iff hL j (s+1)
+  have hs : ((rows p):Multiset ℕ)=p.parts := Multiset.sort_eq _ _
+  rw [hs] at h1 h2
+  have hj : j.val=i.val := rfl
+  change (rows p).get j = s ↔ _
+  omega
+
+/-- Actual hook size at a cell, as arm+leg+1. The caller requires a valid column in the row. -/
+def ferrersHook {N : ℕ} (p : Nat.Partition N) (i : Fin p.parts.card) (m : ℕ) : ℕ :=
+  (rows p).get (Fin.cast (rows_len p).symm i) - m + (ge p.parts m - i.val)
+
+/-- A genuine size-k hook in column m, with row chosen in the Ferrers diagram. -/
+abbrev FerrersHook (N m k : ℕ) := Σ p : Nat.Partition N,
+  { i : Fin p.parts.card //
+      m ≤ (rows p).get (Fin.cast (rows_len p).symm i) ∧ ferrersHook p i m = k }
+
+noncomputable def exactFerrers {N m k : ℕ} : Hook N m k ≃ FerrersHook N m k where
+  toFun h := by
+    refine ⟨h.part, ⟨h.row, ?_⟩⟩
+    have hs := (rows_threshold h.part h.row h.rowSize.val).2 ⟨h.before,h.after⟩
+    have hi := h.inside
+    have hh := h.length_eq
+    have hG := ge_antitone h.part.parts hi
+    have ha := h.after
+    unfold ferrersHook
+    rw [hs]
+    omega
+  invFun w := by
+    let p := w.1
+    let i := w.2.1
+    have hm := w.2.2.1
+    have hk := w.2.2.2
+    let s := (rows p).get (Fin.cast (rows_len p).symm i)
+    have hs_mem : s ∈ p.parts := by
+      rw [← Multiset.sort_eq (· ≥ ·) p.parts]
+      exact List.get_mem _ _
+    have hle : s ≤ N := by
+      have h := single_le_sum (fun _ _ => Nat.zero_le _) s hs_mem
+      rw [p.parts_sum] at h
+      exact h
+    have hB := ((rows_threshold p i s).1 rfl).1
+    have hA := ((rows_threshold p i s).1 rfl).2
+    have hM : m ≤ s := hm
+    have hG := ge_antitone p.parts hM
+    refine ⟨p,⟨s,by omega⟩,i,hm,hB,hA,?_⟩
+    unfold ferrersHook at hk
+    change s-m+(ge p.parts m-i.val)=k at hk
+    dsimp
+    omega
+  left_inv h := by
+    have hs := (rows_threshold h.part h.row h.rowSize.val).2 ⟨h.before,h.after⟩
+    have hse : (⟨(rows h.part).get (Fin.cast (rows_len h.part).symm h.row), by
+        rw [hs]
+        exact h.rowSize.isLt⟩ : Fin (N+1)) = h.rowSize := Fin.ext hs
+    rcases h with ⟨p,s,i,h0,h1,h2,h3⟩
+    dsimp at *
+    congr
+  right_inv w := by rcases w with ⟨p,i,h0,h1⟩; rfl
+
+noncomputable instance (N m k : ℕ) : Fintype (FerrersHook N m k) := Fintype.ofFinite _
+
+theorem cuthbertson_ferrers_conjecture_1 (N m k : ℕ) (hm : 2 ≤ m) (hk : m ≤ k) :
+    Fintype.card (FerrersHook N m k) ≤ Fintype.card (Marked N (m-1)) ∧
+    (m-1 ≤ N → Fintype.card (FerrersHook N m k) < Fintype.card (Marked N (m-1))) := by
+  rw [← Fintype.card_congr (exactFerrers (N := N) (m := m) (k := k))]
+  exact ⟨conjecture_1_nonnegative N m k hm, conjecture_1_positive N m k hm hk⟩
+
+#print axioms cuthbertson_ferrers_conjecture_1
 #print axioms conjecture_1_nonnegative
 #print axioms conjecture_1_positive
 end Cuthbertson
-
 
 namespace Cuthbertson
 
@@ -273,7 +391,7 @@ noncomputable def partSeries (b : ℕ) : PowerSeries ℤ :=
 
 /-- Weight series of partitions with a marked k-hook in column m. -/
 noncomputable def hookSeries (m k : ℕ) : PowerSeries ℤ :=
-  PowerSeries.mk fun n => (Fintype.card (Hook n m k) : ℤ)
+  PowerSeries.mk fun n => (Fintype.card (FerrersHook n m k) : ℤ)
 
 /-- Every coefficient is nonnegative; each coefficient from m-1 onward is strictly positive.
 The source's identities for the two marked-object series give its displayed q-products. -/
@@ -283,10 +401,10 @@ theorem cuthbertson_conjecture_1 (m k : ℕ) (hm : 2 ≤ m) (hk : m ≤ k) :
   constructor
   · intro n
     simp only [map_sub, partSeries, hookSeries, PowerSeries.coeff_mk]
-    exact sub_nonneg.mpr (by exact_mod_cast conjecture_1_nonnegative n m k hm)
+    exact sub_nonneg.mpr (by exact_mod_cast (cuthbertson_ferrers_conjecture_1 n m k hm hk).1)
   · intro n hn
     simp only [map_sub, partSeries, hookSeries, PowerSeries.coeff_mk]
-    exact sub_pos.mpr (by exact_mod_cast conjecture_1_positive n m k hm hk hn)
+    exact sub_pos.mpr (by exact_mod_cast (cuthbertson_ferrers_conjecture_1 n m k hm hk).2 hn)
 
 #print axioms cuthbertson_conjecture_1
 

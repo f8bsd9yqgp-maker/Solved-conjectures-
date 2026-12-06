@@ -2,6 +2,7 @@ Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
 mathlib v4.19.0
 leanprover/lean4:v4.19.0
 lean -DwarningAsError=true -o CuthbertsonFixedHooks.olean CuthbertsonFixedHooks.lean
+'Cuthbertson.cuthbertson_ferrers_conjecture_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Cuthbertson.conjecture_1_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Cuthbertson.conjecture_1_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Cuthbertson.cuthbertson_conjecture_1' depends on axioms: [propext, Classical.choice, Quot.sound]

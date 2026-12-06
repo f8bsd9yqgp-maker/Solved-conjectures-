@@ -40,3 +40,25 @@ For two different candidates $l_1<l_2$ we have $q_{r_2}\le p_{r_1}$. The lower e
 For every $N\ge m-1$, the marked part $m-1$ with ordinal 1 and residual partition consisting only of $N-m+1$ ones is missed. If the residual is nonempty, the only possible $l$ would be 1. The restored partition would have one row reaching column $m$, and its hook in that column has length 1, not $k\ge m\ge2$. If the residual is empty, there is no $l$ to upgrade. Therefore the difference has strictly positive coefficients in every degree $N\ge m-1$; both series vanish below degree $m-1$.
 
 The Lean file verifies the coefficient-count assertion under the partition and hook definitions. The identities of those counts with the printed expressions are the generating-function bridge above; they are not claimed to have been independently Lean-checked.
+
+## Reproduce
+
+In a Lean project pinned to Lean and mathlib 4.19.0, with the mathlib
+cache available, run:
+
+```sh
+lake env lean -DwarningAsError=true CuthbertsonFixedHooks.lean
+```
+
+The top-level formal-power-series assertion is
+`Cuthbertson.cuthbertson_conjecture_1`; the corresponding count theorem is
+`Cuthbertson.cuthbertson_ferrers_conjecture_1`. The file also proves
+that its rank representation is equivalent to the literal arm-plus-leg
+hook on sorted Ferrers rows. The clean build and axiom printout are in
+`lean-check.txt`. The independent finite regression is optional:
+`python3 check_small.py`.
+
+The original paper, public literature, and both solved-conjectures
+repositories were checked on 6 December 2026 UTC. No prior resolution
+of this exact conjecture was located; this is not a claim of exhaustive
+priority.
