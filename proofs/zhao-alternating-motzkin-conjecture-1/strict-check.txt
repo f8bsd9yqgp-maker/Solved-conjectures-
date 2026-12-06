@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+v4.19.0
+'ZhaoMotzkin.zhao_conjecture_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZhaoMotzkin.zhao_alternating_motzkin_conjecture_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
