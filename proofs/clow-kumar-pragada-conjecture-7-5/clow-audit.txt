@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+v4.19.0
+'Clow.fractionalCoverCosts_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clow.fractionalCoverCosts_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clow.clow_7_5_false_chi_f' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clow.mcert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Clow.clow_7_5_false' depends on axioms: [propext, Classical.choice, Quot.sound]

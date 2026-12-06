@@ -1,0 +1,4 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+v4.19.0
+'RipaDiPietro.ripa_di_pietro_conjecture_3_1_multiplicative' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS
