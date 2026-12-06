@@ -1,0 +1,3 @@
+'Dimitrov.dimitrov_7_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dimitrov.dimitrov_7_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dimitrov.singleton_7_5_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
