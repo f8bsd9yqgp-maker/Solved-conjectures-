@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+'Family.origSet_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Family.orig_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Family.midSet_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Family.mid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Family.original_connected' depends on axioms: [propext]
+'Family.no_duplicate_edges' depends on axioms: [propext]
+'Family.finite_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Family.conjecture7_1_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Family.all_positive_triangle_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Family.family_also_under_empty_convention' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Family.every_even_order' depends on axioms: [propext, Classical.choice, Quot.sound]

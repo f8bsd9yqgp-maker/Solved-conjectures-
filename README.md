@@ -1,5 +1,13 @@
 # Solved Conjectures and Solved Math
 
+## Strict middle-graph increase for outer-connected domination (Conjecture 7.1)
+
+Lean verifies Myeongjin Kang’s published counterexample family: for every even order `n ≥ 8`, a connected graph and its middle graph both have outer-connected domination number `n/2`. The formalization checks both exact minima, both conventions for the empty complement, and the negation of the conjecture, with no admitted lemmas or custom axioms.
+
+[Proof and reproduction guide](proofs/middle-graph-outer-connected-domination/README.md) · [Lean source](proofs/middle-graph-outer-connected-domination/Family.lean) · [Axiom audit](proofs/middle-graph-outer-connected-domination/LEAN-AUDIT.txt) · [Original conjecture](https://arxiv.org/abs/2206.15439) · [Kang’s proof, Theorem 3](https://mathdb.com/pdf/2611.00041v1)
+
+AI-assisted formalization, 11 December 2026. No mathematical priority claim.
+
 ## Csikvári’s Conjecture 7.4 (permutation Tutte minimization)
 
 Two disjoint edges score 1, below the proposed four-vertex path minimizer’s 49/36. Lean checks the disproof as stated and a second counterexample on eight vertices. The finite checks use Lean’s native evaluator, with no admitted lemmas or custom axioms. This does not settle a connected-only or asymptotic variant.

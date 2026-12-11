@@ -1,0 +1,7 @@
+original small sets checked: 93
+middle small sets checked: 1160
+family witnesses r=1,s=1: (8, 11)
+family witnesses r=1,s=8: (22, 32)
+family witnesses r=7,s=1: (20, 29)
+family witnesses r=8,s=12: (44, 65)
+family witnesses r=50,s=73: (250, 374)
